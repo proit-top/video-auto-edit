@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+
+# Local model folder (large files)
+models/
+
+# Application directories (content/temp data)
+input/
+output/
+temp/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# System files
+.DS_Store
+Thumbs.db
